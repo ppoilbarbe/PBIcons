@@ -8,6 +8,12 @@ sequential release number within that year (e.g. `2026.1`, `2026.2`, ...).
 
 ## [Unreleased]
 
+## [2026.3] - 2026-11-29
+
+### Added
+
+- Action icons: `collapse-all`, `expand-all` (SVG source and PNG).
+
 ## [2026.2] - 2026-11-23
 
 ### Added
