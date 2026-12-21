@@ -1,0 +1,1 @@
+Une image qui représente des informations sur le Mah-Jong mais dans un environnement Tolkien. La scène est située dans la Moria, mais bien éclairé. Aucun texte sauf "Mah-Jong" qui apparait gravé sur une pierre à droite de l'image. La transparence doit prendre une forme ovale aux bords dentelés (avec dégradé vers transparent).

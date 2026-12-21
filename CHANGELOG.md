@@ -8,6 +8,13 @@ sequential release number within that year (e.g. `2026.1`, `2026.2`, ...).
 
 ## [Unreleased]
 
+## [2026.5] - 2026-12-21
+
+### Added
+
+- Cardolan banner images: `banner-links`, `banner-mahjong`, `banner-programs`
+  (PNG with their generation prompts).
+
 ## [2026.4] - 2026-12-18
 
 ### Added
